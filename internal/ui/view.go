@@ -11,10 +11,10 @@ var titleStyle = lipgloss.NewStyle().
 	Foreground(lipgloss.Color("205"))
 
 func (m Model) View() string {
-	title := titleStyle.Render("My Go TUI App")
+	title := titleStyle.Render("My AI Committer")
 
 	return fmt.Sprintf(
-		"%s\n\nCounter: %d\n\n↑/k increment\n↓/j decrement\nq to quit\n",
+		"%s\n\nCounter: %d\n\n1. check git repo \n2. generate commit message from diff\nq to quit\n",
 		title,
 		m.counter,
 	)
